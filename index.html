@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>TRANG WEB CÁ NHÂN</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Banner */
+        .banner {
+            background: url("banner.jpg") no-repeat center;
+            background-size: cover;
+            height: 300px;
+            position: relative;
+        }
+
+        .banner h1 {
+            position: absolute;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: red;
+            font-size: 26px;
+            text-align: center;
+        }
+
+        /* Menu */
+        .menu {
+            display: flex;
+            justify-content: space-around;
+            padding: 15px;
+            background: #eee;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: blue;
+            font-size: 18px;
+        }
+
+        /* Nội dung */
+        .content {
+            padding: 20px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile img {
+            width: 120px;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        .info {
+            font-size: 16px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #00cccc;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Banner -->
+    <div class="banner">
+        <h1>CHÀO MỪNG ĐẾN VỚI TRANG WEB CÁ NHÂN CỦA LÊ ĐÌNH CƠ</h1>
+    </div>
+
+    <!-- Menu -->
+    <div class="menu">
+        <a href="#">Chia sẻ</a>
+        <a href="#">Học hỏi</a>
+        <a href="#">Sáng tạo</a>
+    </div>
+
+    <!-- Nội dung -->
+    <div class="content">
+        <div class="profile">
+            <img src="avatar.jpg" alt="Ảnh cá nhân">
+            <div class="info">
+                <p>- Tên: Lê Đình Cơ</p>
+                <p>- Lớp: 12A6</p>
+                <p>- Trường: THPT Nguyễn Huệ</p>
+                <p>- Địa chỉ: Phú Thọ, Bình Phú, Tây Sơn</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© Copyright 2026. Lê Đình Cơ</p>
+        <p>Số điện thoại: 0901427384</p>
+        <p>Email: ledinhco505@gmail.com</p>
+    </div>
+
+</body>
+</html>
